@@ -80,7 +80,12 @@ fastobo: hp.obo
 noequivalents:
 	$(ROBOT) reason --input $(SRC) remove --select imports reason --reasoner ELK --equivalent-classes-allowed asserted-only --output test.owl && rm test.owl && echo "Success"
 
-test: sparql_test test_obo hp_error consistency noequivalents fastobo
+# Tests that no string in the EDIT file contains a line break (odd number of unescaped quotes on a line)
+.PHONY: no_line_breaks
+no_line_breaks: $(SRC)
+	awk '!/^# / {line = $$0; gsub(/\\./, "", line); if (gsub(/"/, "", line) % 2 || /\r/) {match($$0, /HP_[0-9]+/); print FILENAME ":" FNR ": " (RSTART ? substr($$0, RSTART, RLENGTH) : substr($$0, 1, 100)); bad = 1}} END {if (bad) print "found line breaks in ontology. remove those!"; exit bad}' $<
+
+test: no_line_breaks sparql_test test_obo hp_error consistency noequivalents fastobo
 
 hp_labels.csv: $(SRC)
 	robot query --use-graphs true -f csv -i $(SRC) --query ../sparql/term_table.sparql $@
