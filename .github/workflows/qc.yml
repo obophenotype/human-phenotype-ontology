@@ -26,6 +26,9 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
 
+      - name: Check for line breaks
+        run: cd src/ontology && make no_line_breaks
+
       - name: Run ontology QC checks
         env:
           DEFAULT_BRANCH: master
