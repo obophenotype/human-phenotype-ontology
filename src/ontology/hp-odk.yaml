@@ -66,13 +66,13 @@ import_group:
     - <http://purl.obolibrary.org/obo/uberon/core#SENSU*>
     - <http://purl.obolibrary.org/obo/uberon/core#SYSTEMATIC*>
   slme_individuals: exclude
-  mirror_max_time_download: 400
   products:
     - id: nbo
       use_base: TRUE
+      mirror_type: custom
     - id: pr
       make_base: TRUE
-      mirror_from: https://raw.githubusercontent.com/obophenotype/pro_obo_slim/master/pr_slim.owl
+      mirror_from: http://purl.obolibrary.org/obo/upheno/pr_slim.owl
     - id: go
       make_base: TRUE
     - id: uberon 
@@ -93,12 +93,45 @@ import_group:
     - id: mpath
       make_base: TRUE
 robot_java_args: '-Xmx8G'
-robot_plugins:
+robot:
   plugins:
     - name: upheno
       mirror_from: https://github.com/monarch-initiative/monarch-robot-plugins/releases/latest/download/monarch-robot-extensions.jar
-    - name: sssom
-      mirror_from: https://github.com/gouttegd/sssom-java/releases/download/sssom-java-1.9.0/sssom-robot-plugin-1.9.0.jar
+  report:
+    release_reports: True
+    fail_on : ERROR
+    use_labels: False
+    custom_profile: False
+    ensure_owl2dl_profile: True
+    report_on:
+      - edit
+    custom_sparql_checks :
+      - equivalent-classes
+      - owldef-self-reference
+      - synonym_ends_with_illegal_character
+      - deprecated_class_reference
+      - iri-range
+      - label-with-iri
+      - taxon-range
+      - double-space
+      - illegal-synonym-type
+      - deprecated-consider
+      - illegal-annotation-property
+      - orcid-contributor
+      - orcid-xref-is-not-formatted-correctly
+      - xref-uses-unknown-prefix
+      - noparent
+      - nolabels
+      - missing-parent-hpo
+      - primary-label-translation-tag
+      - self-reference
+    custom_sparql_exports :
+      - basic-report
+      - xrefs
+      - synonyms
+      - layperson-synonyms
+      - autoimmune-antibody-report
+      - hp-attribution-report
 allow_equivalents: asserted-only
 pattern_pipelines_group:
   products:
@@ -196,40 +229,5 @@ babelon_translation_group:
       maintenance: mirror
       mirror_babelon_from: https://raw.githubusercontent.com/obophenotype/hpo-translations/main/babelon/hp-es.babelon.tsv
       mirror_synonyms_from: https://raw.githubusercontent.com/obophenotype/hpo-translations/main/babelon/hp-es.synonyms.tsv
-robot_report:
-  release_reports: True
-  fail_on : ERROR
-  use_labels: False
-  custom_profile: False
-  ensure_owl2dl_profile: True
-  report_on:
-    - edit
-  custom_sparql_checks :
-    - equivalent-classes
-    - owldef-self-reference
-    - synonym_ends_with_illegal_character
-    - deprecated_class_reference
-    - iri-range
-    - label-with-iri
-    - taxon-range
-    - double-space
-    - illegal-synonym-type
-    - deprecated-consider
-    - illegal-annotation-property
-    - orcid-contributor
-    - orcid-xref-is-not-formatted-correctly
-    - xref-uses-unknown-prefix
-    - noparent
-    - nolabels
-    - missing-parent-hpo
-    - primary-label-translation-tag
-    - self-reference
-  custom_sparql_exports :
-    - basic-report
-    - xrefs
-    - synonyms
-    - layperson-synonyms
-    - autoimmune-antibody-report
-    - hp-attribution-report
 documentation:
   documentation_system: mkdocs
