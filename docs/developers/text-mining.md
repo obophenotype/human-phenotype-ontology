@@ -12,7 +12,7 @@ FastHPOCR is a Python package a dictionary-based approach using a pre-built larg
   </div>
 </div>
 <p class="hpo-caption" markdown="1">
-  [Groza T, et al (2024)  Bioinformatics 40:btae406](https://pubmed.ncbi.nlm.nih.gov/38913850/){:target="\_blank"}
+  [Groza T, et al. (2024) Bioinformatics 40:btae406](https://pubmed.ncbi.nlm.nih.gov/38913850/){:target="\_blank"}
 </p>
 
 

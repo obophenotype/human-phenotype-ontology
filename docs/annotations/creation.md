@@ -43,12 +43,12 @@ These lines have a "traceable author statement" (TAS). If the reference is indic
     | **qualifier** | — |
     | **hpo_id** | `HP:0000178` |
     | **reference** | `OMIM:183400` |
-    | **evidence** | `TASP` |
+    | **evidence** | `TAS` |
     | **onset** | — |
     | **frequency** | — |
     | **sex** | — |
     | **modifier** | — |
-    | **aspect** | — |
+    | **aspect** | `P` |
     | **biocuration** | `HPO:lccarmody[2018-10-03]` |
 
 
@@ -74,10 +74,10 @@ They were created by manual biocuration of the indicated article (PMID).
     | **biocuration** | `HPO:probinson[2022-07-04]` |
 
 
-# Orphanet annotations
+## Orphanet annotations
 
 The annotations of the HPO project are to OMIM disease identifiers. We additionally offer annotations created by expert panels by the [Orphanet](https://www.orpha.net/en/disease){:target="\_blank"} consortium. These annotations represent a complementary resource. 
-Orphanet annotations use ORPHA identifiers, e.g., [ORPHA:221139](https://hpo.jax.org/browse/disease/ORPHA:221139).
+Orphanet annotations use ORPHA identifiers, e.g., [ORPHA:221139](https://hpo.jax.org/disease/ORPHA:221139).
 
 
 

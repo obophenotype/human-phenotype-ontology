@@ -12,7 +12,7 @@ made since 2017.
 
 There are a few reasons that the HPO will make a term obsolete.
 
-1. Inadvertantly, two separate terms were created that are actually synonymous -- we therefore merge these terms by transfering all of the information from one term to the other and then making the former term obsolete.
+1. Inadvertently, two separate terms were created that are actually synonymous -- we therefore merge these terms by transferring all of the information from one term to the other and then making the former term obsolete.
 2. Domain experts review a term and decide the term is not accurate or useful.
 
 A major concern with obsoleting a term is that external users may have used the term to annotate a patient, and if we just removed the term without a trace, then the external user would essentially lose information. We therefore do several things to help external users, and we only obsolete a term if absolutely necessary. Term obsoletion was commonly required in the early years of the HPO project, but as the quality has grown, it is only rarely necessary now.
@@ -38,4 +38,4 @@ Please note that obsolete terms cannot have alt_ids, since this will cause obscu
 In general, the updated term will retain the position of one of the merged terms in the hierarchy. In rare cases, domain experts will recommend revising the hierarchy while merging terms. 
 
 ## When a term is updated, can the meaning of the term  significantly change? 
-Terms are only updated in this way of the clinical meaning of the term is not changed (or if there is at most a trivial change).
+Terms are only updated in this way if the clinical meaning of the term is not changed (or if there is at most a trivial change).

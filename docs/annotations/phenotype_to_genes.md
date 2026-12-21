@@ -19,7 +19,7 @@ then phenotype_to_genes.txt contains:
 
 ### Included terms
 This file only contains annotations to HPO terms that are descendants of
-[Phenotypic abnormality](https://hpo.jax.org/app/browse/term/HP:0000118){:target="\_blank"}.
+[Phenotypic abnormality](https://hpo.jax.org/term/HP:0000118){:target="\_blank"}.
 
 
 ### File format
@@ -30,7 +30,6 @@ Here is a sample of the file format.
 | HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| OMIM:184255 |
 | HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| OMIM:271700 |
 | HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| OMIM:151210 |
-| HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| ORPHA: |
 | HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| OMIM:183900 |
 | HP:0003300| Ovoid vertebral bodies| 1280| COL2A1| ORPHA:1856  |
 | HP:0003300 | Ovoid vertebral bodies | 2335| FN1 | OMIM:184255 |

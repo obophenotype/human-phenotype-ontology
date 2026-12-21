@@ -27,7 +27,7 @@ Human Phenotype Ontology across different programming languages.
 
 ## Rust
 ???+ abstract "Rust libraries"
-    **ontolius**
+    **ontolius**  
     [:material-language-rust: crates.io](https://crates.io/crates/ontolius){ target="_blank" }
 
     A fast and safe crate for working with biomedical ontologies including HPO.

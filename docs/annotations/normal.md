@@ -4,10 +4,10 @@ The HPO contains terms that denote abnormal phenotypic features. There are no te
 
 # How can HPO be used to state that a clinical finding was normal?
 
-To state for instance, we state that the abnormal term was excluded. For instance, to state that renal echogenicity was normal, we would state
+To record a normal finding, we state that the corresponding abnormal term was excluded. For instance, to state that renal echogenicity was normal, we would state
 
 
-[Abnormal renal echogenicity (HP:0033130)](https://hpo.jax.org/browse/term/HP:0033130): **Excluded**.
+[Abnormal renal echogenicity (HP:0033130)](https://hpo.jax.org/term/HP:0033130): **Excluded**.
 
 
 There are many ways that HPO-based databases can represent this information. 
@@ -18,9 +18,9 @@ three HPO terms and eight patients in whom an HPO term was observed, excluded, o
 
 | HPO Term | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |
 |----------|----|----|----|----|----|----|----|----|
-| [Primum atrial septal defect (HP:0010445](https://hpo.jax.org/browse/term/HP:0010445) | excluded | na | observed | observed | na | observed | observed | na |
-| [Hypernatremia  (HP:0003228)](https://hpo.jax.org/browse/term/HP:0003228) | observed | observed | na | excluded | na | observed | na | excluded |
-| [Splenomegaly (HP:0001744)](https://hpo.jax.org/browse/term/HP:0001744) | na | excluded | excluded | eobserved | observed | na | observed | na |
+| [Primum atrial septal defect (HP:0010445](https://hpo.jax.org/term/HP:0010445) | excluded | na | observed | observed | na | observed | observed | na |
+| [Hypernatremia  (HP:0003228)](https://hpo.jax.org/term/HP:0003228) | observed | observed | na | excluded | na | observed | na | excluded |
+| [Splenomegaly (HP:0001744)](https://hpo.jax.org/term/HP:0001744) | na | excluded | excluded | observed | observed | na | observed | na |
 
 
 
@@ -31,4 +31,4 @@ The [Phenopacket Schema](../phenopackets/index.md){:target="\_blank"} was design
 
 ## What to exclude
 
-It is good to annotate observed findings as specifically as possible (e.g., [Renal cortical hypoechogeneity HP:0033133](https://hpo.jax.org/browse/term/HP:0033133){:target="\_blank"} rather than [Abnormal renal echogenicity HP:0033130](https://hpo.jax.org/browse/term/HP:0033130){:target="\_blank"}). However, if say sonography was used to investigate the kidney, then one provides more information by indicating that [Abnormal renal echogenicity HP:0033130](https://hpo.jax.org/browse/term/HP:0033130){:target="\_blank"} was excluded because there are several different types of abnormal renal echogenicity (child terms) that are also excluded.
+It is good to annotate observed findings as specifically as possible (e.g., [Renal cortical hypoechogeneity HP:0033133](https://hpo.jax.org/term/HP:0033133){:target="\_blank"} rather than [Abnormal renal echogenicity HP:0033130](https://hpo.jax.org/term/HP:0033130){:target="\_blank"}). However, if say sonography was used to investigate the kidney, then one provides more information by indicating that [Abnormal renal echogenicity HP:0033130](https://hpo.jax.org/term/HP:0033130){:target="\_blank"} was excluded because there are several different types of abnormal renal echogenicity (child terms) that are also excluded.

@@ -1,6 +1,6 @@
 # genes_to_disease.txt
 
-This file provides the disease to gene mappings that are used to create the phenotype.hpoa file.
+This file provides the disease-to-gene mappings produced by the same pipeline that generates phenotype.hpoa.
 
 
 

@@ -9,15 +9,15 @@ The simplest way to contribute to the HPO is to make a new term request on our [
 First, please look at the current HPO and check whether the term is already there. Use the browser on this website.
 
 ## Is the term you are looking for a synonym of an existing term?
-If you do not immediately find the term you are looking for, please look for synonyms. One way of doing this is to go to a likely parent of the term and peruse all of the children to spot a likely synonym. For instance, if you are looking for a term entitled Defect in the atrial septum and do not find it, go to the term [Abnormal cardiac atrium morphology (HP:0005120)](https://hpo.jax.org/browse/term/HP:0005120){:target="\_blank"}. and look through all of the children. With some luck you will find the term 
-[Atrial septal defect (HP:0001631)](https://hpo.jax.org/browse/term/HP:0001631){:target="\_blank"} and recognize that *Defect in the atrial septum* is listed as a synonym of [Atrial septal defect (HP:0001631)](https://hpo.jax.org/browse/term/HP:0001631){:target="\_blank"}.
+If you do not immediately find the term you are looking for, please look for synonyms. One way of doing this is to go to a likely parent of the term and peruse all of the children to spot a likely synonym. For instance, if you are looking for a term entitled Defect in the atrial septum and do not find it, go to the term [Abnormal cardiac atrium morphology (HP:0005120)](https://hpo.jax.org/term/HP:0005120){:target="\_blank"}. and look through all of the children. With some luck you will find the term 
+[Atrial septal defect (HP:0001631)](https://hpo.jax.org/term/HP:0001631){:target="\_blank"} and recognize that *Defect in the atrial septum* is listed as a synonym of [Atrial septal defect (HP:0001631)](https://hpo.jax.org/term/HP:0001631){:target="\_blank"}.
 
 ## Bundled terms
-If you find a description in a publication such as "Sparse eyebrows and eyelashes", note that the description is referring to two separate phenotypic features. The HPO would encode this using two different terms, [Sparse eyebrow (HP:0045075)](https://hpo.jax.org/browse/term/HP:0045075){:target="\_blank"} and 
-[Sparse eyelashes (HP:0000653)](https://hpo.jax.org/browse/term/HP:0000653){:target="\_blank"}. The idea is that one HPO term should refer to an atomic phenotypic abnormality rather than to a collection of abnormalities observed in an individual patient. Please debundle the description and proceed as described above. This is a central tenet of Deep phenotyping.
+If you find a description in a publication such as "Sparse eyebrows and eyelashes", note that the description is referring to two separate phenotypic features. The HPO would encode this using two different terms, [Sparse eyebrow (HP:0045075)](https://hpo.jax.org/term/HP:0045075){:target="\_blank"} and 
+[Sparse eyelashes (HP:0000653)](https://hpo.jax.org/term/HP:0000653){:target="\_blank"}. The idea is that one HPO term should refer to an atomic phenotypic abnormality rather than to a collection of abnormalities observed in an individual patient. Please debundle the description and proceed as described above. This is a central tenet of deep phenotyping.
 
 ## Anatomy of a good term suggestion
-A good term request provides the information shown in Table 1. Please use our GitHub [issue tracker](https://github.com/obophenotype/human-phenotype-ontology/issues){:target="\_blank"}, choosing the “New Term” template.
+A good term request provides the information shown in Table 1. Please use our GitHub [issue tracker](https://github.com/obophenotype/human-phenotype-ontology/issues){:target="\_blank"}, choosing the “Add term” template.
 <table class="alt-rows-table">
   <thead>
     <tr>
@@ -44,7 +44,7 @@ A good term request provides the information shown in Table 1. Please use our Gi
     </tr>
     <tr>
       <td>Parent term</td>
-      <td>Abnormal Descemet membrane morphology [HP:0011490](https://hpo.jax.org/browse/term/HP:0011490){:target="\_blank"}</td>
+      <td>Abnormal Descemet membrane morphology <a href="https://hpo.jax.org/term/HP:0011490" target="_blank">HP:0011490</a></td>
     </tr>
     <tr>
       <td>Disease association</td>

@@ -47,8 +47,8 @@ markdown_extensions:
   - md_in_html
   - tables
   - pymdownx.emoji:
-      emoji_index: !!python/name:materialx.emoji.twemoji
-      emoji_generator: !!python/name:materialx.emoji.to_svg
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
 site_url: https://obophenotype.github.io/human-phenotype-ontology/
 repo_url: https://github.com/obophenotype/human-phenotype-ontology/
@@ -73,25 +73,22 @@ nav:
     - Editors guides:
         - Protege: editors/protege.md
         - Standard ODK workflows:
-            - Overview: odk-workflows/index.md
-            - Editors Workflow: odk-workflows/EditorsWorkflow.md
-            - Release Workflow: odk-workflows/ReleaseWorkflow.md
-            - Manage your ODK Repository: odk-workflows/RepoManagement.md
-            - Setting up Docker for ODK: odk-workflows/SettingUpDockerForODK.md
-            - Imports management: odk-workflows/UpdateImports.md
-            - Components management: odk-workflows/components.md
-            - Managing the documentation: odk-workflows/ManageDocumentation.md
-            - Managing your automated testing: odk-workflows/ManageAutomatedTest.md
-            - Continuous Integration: odk-workflows/ContinuousIntegration.md
-            - Your ODK Repository Overview: odk-workflows/RepositoryFileStructure.md
-        - Design Patterns:
-            - Design Patterns Overview: templates/dosdp.md
+            - Overview: developers/odk-workflows/index.md
+            - Editors Workflow: developers/odk-workflows/EditorsWorkflow.md
+            - Release Workflow: developers/odk-workflows/ReleaseWorkflow.md
+            - Manage your ODK Repository: developers/odk-workflows/RepoManagement.md
+            - Setting up Docker for ODK: developers/odk-workflows/SettingUpDockerForODK.md
+            - Imports management: developers/odk-workflows/UpdateImports.md
+            - Components management: developers/odk-workflows/components.md
+            - Managing the documentation: developers/odk-workflows/ManageDocumentation.md
+            - Managing your automated testing: developers/odk-workflows/ManageAutomatedTest.md
+            - Continuous Integration: developers/odk-workflows/ContinuousIntegration.md
+            - Your ODK Repository Overview: developers/odk-workflows/RepositoryFileStructure.md
   - Phenopackets: 
       - Introduction: phenopackets/index.md
       - Applications: phenopackets/applications.md
       - Biocuration: phenopackets/curation.md
       - For developers: phenopackets/developers.md
-      - HPO-related applications: phenopackets/applications.md
       - FHIR IG: phenopackets/fhir.md
   - Annotations:
       - Intro: annotations/introduction.md
@@ -103,11 +100,10 @@ nav:
       - How are annotations created?: annotations/creation.md
       - Normal findings: annotations/normal.md
   - Tools: 
-      -Overview: tools/overview.md
-      -SAMS: tools/sams.md
+      - Overview: tools/overview.md
+      - SAMS: tools/sams.md
   - Community:
       - Introduction: community/index.md
- 
       - Cite the HPO: community/cite.md
       - HPO Internationalization Effort: https://obophenotype.github.io/hpo-translations/
   - Contributing:

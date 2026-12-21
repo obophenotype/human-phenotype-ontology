@@ -17,18 +17,18 @@ The GA4GH Phenopacket schema consists of several optional elements, each of whic
 
 ## Tutorial
 
-We have published a detailed example and tutorial for how to encode the clinical data of an individual with a Mendelian rare disease (retinoblastoma) in [Ladewig et al. 2022](https://pubmed.ncbi.nlm.nih.gov/36910590/){:target="\_blank"}.
+We have published a detailed example and tutorial for how to encode the clinical data of an individual with a Mendelian rare disease (retinoblastoma) in [Ladewig et al. 2023](https://pubmed.ncbi.nlm.nih.gov/36910590/){:target="\_blank"}.
 
 The schema is available on its [GitHub repository](https://github.com/phenopackets/phenopacket-schema){:target="\_blank"} in addition to detailed [documentation](https://phenopacket-schema.readthedocs.io/en/latest/){:target="\_blank"}.
 
 
 ## Phenopackets and HPO
 
-The GA4GH Phenopacket Schema allows more context to be provided for phenotypic abnormalities than a list of HPO terms without additional data. For instance, we can specify the age of onset, the severity, the resolution (abatement, or “offset”) of a feature, other modifiers from the HPO’s [Clinical Modifier](https://hpo.jax.org/app/browse/term/HP:0012823){:target="\_blank"}  subontology, and also provides a standard syntax for reporting that a particular feature was explicitly excluded by clinical examination.
+The GA4GH Phenopacket Schema allows more context to be provided for phenotypic abnormalities than a list of HPO terms without additional data. For instance, we can specify the age of onset, the severity, the resolution (abatement, or “offset”) of a feature, other modifiers from the HPO’s [Clinical Modifier](https://hpo.jax.org/term/HP:0012823){:target="\_blank"}  subontology, and also provides a standard syntax for reporting that a particular feature was explicitly excluded by clinical examination.
 
 
 <figure markdown>
-![Phenopacket Schema](../img/phenopackets-pfeature.png){ width="600" }
+![PhenotypicFeature element](../img/phenopackets-pfeature.png){ width="600" }
 <figcaption><b>Overview of the PhenotypicFeature element of the GA4GH Phenopacket Schema</b>.
 </figcaption>
 </figure>

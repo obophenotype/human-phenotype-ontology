@@ -53,7 +53,7 @@ Once your [CI checks](ContinuousIntegration.md) have passed, and your reviews ar
 
 ### Problems with memory
 
-When you are dealing with large ontologies, you need a lot of memory. When you see error messages relating to large ontologies such as CHEBI, PRO, NCBITAXON, or Uberon, you should think of memory first, see [here](https://github.com/INCATools/ontology-development-kit/blob/master/docs/DealWithLargeOntologies.md).
+When you are dealing with large ontologies, you need a lot of memory. When you see error messages relating to large ontologies such as CHEBI, PRO, NCBITAXON, or Uberon, you should think of memory first, see [here](https://oboacademy.github.io/obook/howto/deal-with-large-ontologies/).
 
 ### Problems when using OBO format based tools
 

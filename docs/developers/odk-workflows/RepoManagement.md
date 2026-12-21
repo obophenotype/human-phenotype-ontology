@@ -204,4 +204,4 @@ components:
         - template2.tsv
 ```
 
-_Note_: if your mirror is particularly large and complex, read [this ODK recommendation](https://github.com/INCATools/ontology-development-kit/blob/master/docs/DealWithLargeOntologies.md).
+_Note_: if your mirror is particularly large and complex, read [this ODK recommendation](https://oboacademy.github.io/obook/howto/deal-with-large-ontologies/).

@@ -12,7 +12,7 @@ SAMS offers four main modes:
 
 <div class="hpo-figure">
   <div class="wide">
-    <img src="../../img/sams.jpg" alt="FastHPOCR">
+    <img src="../../img/sams.jpg" alt="SAMS">
   </div>
 </div>
 <p class="hpo-caption" markdown="1">

@@ -1,12 +1,11 @@
-
-## For developers
+# For developers
 
 Several libraries are available to support the creation and use of Phenopackets with HPO data.
 
 
 ---
 
-## Creation and Q/C
+## Creation and QC
 
 <div class="grid cards" markdown>
 
@@ -22,7 +21,7 @@ Several libraries are available to support the creation and use of Phenopackets 
  
 - :material-keyboard: **Phenopackets (Java library)**  
   <small>The Phenopacket schema is defined using Protobuf which is “a language-neutral, platform-neutral extensible mechanism for serializing structured data”. This is the Java library generated from the protobuf distribution.</small>  
-  [:material-open-in-new: Maven Central]( https://mvnrepository.com/artifact/org.phenopackets){ target="_blank" }
+  [:material-open-in-new: Maven Central](https://central.sonatype.com/namespace/org.phenopackets){ target="_blank" }
 
 - :material-keyboard: **Phenopackets (Rust library)**  
   <small>The Phenopacket schema is defined using Protobuf which is “a language-neutral, platform-neutral extensible mechanism for serializing structured data”. This is the Rust library generated from the protobuf distribution.</small>  

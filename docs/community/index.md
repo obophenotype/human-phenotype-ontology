@@ -6,33 +6,33 @@ The HPO has been a community project since its inception in 2008. We are indebte
 
 <div class="grid-container">
     <div class="grid-item">
-      <img src="../img/jax_logo.png" alt="Logo 1">
+      <img src="../img/jax_logo.png" alt="The Jackson Laboratory">
     </div>
     <div class="grid-item">
-      <img src="../img/bih-logo.svg" alt="Logo 2">
+      <img src="../img/bih-logo.svg" alt="Berlin Institute of Health">
     </div>
     <div class="grid-item">
-      <img src="../img/monarch-logo.png" alt="Logo 2">
+      <img src="../img/monarch-logo.png" alt="Monarch Initiative">
     </div>
     <div class="grid-item">
-      <img src="../img/berkeley-logo.svg" alt="Logo 2">
+      <img src="../img/berkeley-logo.svg" alt="Lawrence Berkeley National Laboratory">
     </div>
     <div class="grid-item">
-      <img src="../img/qm-logo-black.svg" alt="Logo 2">
+      <img src="../img/qm-logo-black.svg" alt="Queen Mary University of London">
     </div>
     <div class="grid-item">
-      <img src="../img/EMBL_EBI_Logo_black.svg" alt="Logo 2">
+      <img src="../img/EMBL_EBI_Logo_black.svg" alt="EMBL-EBI">
     </div>
     <div class="grid-item">
-      <img src="../img/renci-logo.png" alt="Logo 2">
+      <img src="../img/renci-logo.png" alt="RENCI">
     </div>
     <div class="grid-item">
-      <img src="../img/omim-logo.jpg" alt="Logo 2">
+      <img src="../img/omim-logo.jpg" alt="OMIM">
     </div>
     <div class="grid-item">
-      <img src="../img/orphanet-logo.png" alt="Logo 2">
+      <img src="../img/orphanet-logo.png" alt="Orphanet">
     </div>
     <div class="grid-item">
-      <img src="../img/gimr-logo.png" alt="Logo 2">
+      <img src="../img/gimr-logo.png" alt="Garvan Institute of Medical Research">
     </div>
 </div>
