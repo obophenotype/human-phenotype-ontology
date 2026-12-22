@@ -634,10 +634,16 @@ patterns dosdp: dosdp_validation $(PATTERNDIR)/pattern.owl $(PATTERNDIR)/definit
 .PHONY: download_patterns
 download_patterns: | $(TMPDIR)
 	mkdir -p $(TMPDIR)/dosdp
-	$(foreach url, $(EXTERNAL_PATTERN_URLS), \
-	          odk-helper download --output $(TMPDIR)/dosdp/$(notdir $(url)) \
-	                              --reference $(PATTERNDIR)/dosdp-patterns/$(notdir $(url)) \
-	                              $(url);)
+	@status=0 ; \
+	for url in $(EXTERNAL_PATTERN_URLS) ; do \
+	        odk-helper download --output $(TMPDIR)/dosdp/$${url##*/} \
+	                            --reference $(PATTERNDIR)/dosdp-patterns/$${url##*/} \
+	                            $$url || status=1 ; \
+	done ; \
+	if [ $$status -ne 0 ]; then \
+	        rm -f $(TMPDIR)/dosdp/*.info ; \
+	fi ; \
+	exit $$status
 
 .PHONY: update_patterns
 update_patterns: download_patterns
@@ -1327,7 +1333,7 @@ validate_idranges:
 	        dicer-cli policy --assume-manchester --show-owlapi-error hp-idranges.owl ; \
 	fi
 
-# Deprecated: Use 'sh run.sh odk update' without using the Makefile.
+# Deprecated: Use 'sh run.sh update_repo' without using the Makefile.
 .PHONY: update_repo
 update_repo:
 	odk update
@@ -1401,7 +1407,7 @@ help:
 	@echo "$$ODK_HELP_MESSAGE"
 
 define ODK_HELP_MESSAGE
-Usage: [IMAGE=(odklite|odkfull)] [ODK_DEBUG=yes] sh run.sh make [(MIR|IMP|IMP_LARGE|COMP|PAT)=(false|true)] command
+Usage: [ODK_IMAGE=(odklite|odkfull)] [ODK_DEBUG=yes] sh run.sh make [(MIR|IMP|IMP_LARGE|COMP|PAT)=(false|true)] command
 
    or: odkrun [--lite] [--debug] make [(MIR|IMP|IMP_LARGE|COMP|PAT)=(false|true)] command
 
@@ -1428,7 +1434,7 @@ Imports management:
 * no-mirror-refresh-imports:		Refresh all imports without downloading mirrors.
 * refresh-imports-excluding-large:	Refresh all imports and mirrors, but skipping the ones labelled
 					as 'is_large'.
-* mirror-%:				Refresh a single mirror.
+* $(MIRRORDIR)/%.owl:				Refresh a single mirror.
 
 DOSDP templates
 * dosdp:			Run the DOSDP patterns pipeline: Run tests, then build OWL files
@@ -1472,7 +1478,7 @@ Tricks:
 * To forcefully rebuild a target even if nothing has changed, either
   invoke the 'clean' target (which will wipe out intermediate files)
   or touch a file that your target depends on (typically the -edit file).
-* Use the IMAGE parameter to the run.sh script to use a different image like odklite
+* Use the ODK_IMAGE parameter to the run.sh script to use a different image like odklite
   (or use odkrun's --image option).
 * Use ODK_DEBUG=yes sh run.sh make ... to print information about timing and debugging
   (or use odkrun's --debug option).

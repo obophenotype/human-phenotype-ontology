@@ -77,7 +77,7 @@ _WARNING_. Note that doing this is a _widespread antipattern_ (see related [issu
 
 ### Refresh imports
 
-If you want to refresh the import yourself (this may be necessary to pass the travis tests), and you have the ODK installed, you can do the following (using go as an example):
+If you want to refresh the import yourself (this may be necessary to pass the travis tests), and you have the ODK installed, you can do the following.
 
 First, you navigate in your terminal to the ontology directory (underneath src in your hpo root directory). 
 
@@ -85,28 +85,23 @@ First, you navigate in your terminal to the ontology directory (underneath src i
 $ cd src/ontology
 ```
 
-Then, you regenerate the import that will now include any new terms you have added. Note: You must have [docker installed](SettingUpDockerForODK.md).
+Then, you regenerate the imports that will now include any new terms you have added. Note: You must have [docker installed](SettingUpDockerForODK.md).
 
 ```console
-$ sh run.sh make PAT=false imports/go_import.owl -B
+$ sh run.sh make refresh-imports
 ```
 
-Since ODK 1.2.27, it is also possible to simply run the following, which is the same as the above:
+If you wish to skip refreshing the mirrors, i.e. skip downloading the latest versions of the source ontologies for your imports, you can run the following instead:
+
+```console
+$ sh run.sh make no-mirror-refresh-imports
+```
+
+If your ontology does not use the [base module approach](#using-the-base-module-approach), you can also refresh a single import (using go as an example), with or without refreshing its mirror:
 
 ```console
 $ sh run.sh make refresh-go
-```
-
-Note that in case you changed the defaults, you need to add `IMP=true` and/or `MIR=true` to the command below:
-
-```console
-$ sh run.sh make IMP=true MIR=true PAT=false imports/go_import.owl -B
-```
-
-If you wish to skip refreshing the mirror, i.e. skip downloading the latest version of the source ontology for your import (e.g. `go.owl` for your go import) you can set `MIR=false` instead, which will do the exact same thing as the above, but is easier to remember:
-
-```console
-$ sh run.sh make IMP=true MIR=false PAT=false imports/go_import.owl -B
+$ sh run.sh make no-mirror-refresh-go
 ```
 
 ## Using the Base Module approach

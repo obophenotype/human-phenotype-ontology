@@ -38,6 +38,9 @@ In this example, the component will be derived from the templates found in `src/
 Likewise, the ODK can generate the required code for the case where the component is to be derived from SSSOM mappings:
 
 ```yaml
+sssom_mappingset_group:
+  products:
+    - id: my-mappings
 components:
   products:
     - filename: your-component-name.owl
