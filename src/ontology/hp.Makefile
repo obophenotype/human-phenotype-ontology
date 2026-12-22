@@ -516,6 +516,11 @@ hpo_diff: hpo_jar tmp/$(ONT).obo.new tmp/$(ONT).obo.old
 	java -jar $(HPODIFFJAR) tmp/$(ONT).obo.new tmp/$(ONT).obo.old
 	cp tmp/hpodiff*.xlsx reports
 
+# The diff between the previously published release (tmp/hp.obo.old) and this release,
+# attached to the GitHub release as an asset.
+HPODIFF_OLD_VERSION=$(shell grep -m1 '^data-version' tmp/$(ONT).obo.old 2>/dev/null | sed 's|.*/||')
+HPODIFF_RELEASE_ASSET=reports/hpodiff_$(ONT)_$(HPODIFF_OLD_VERSION)_to_$(ONT)_$(VERSION).xlsx
+
 ##################
 ### KGCL Diff ####
 ##################
@@ -837,13 +842,15 @@ hpoa:
 	cp $(RARE_DISEASE_DIR)/current/genes_to_disease.txt $(HPOA_DIR)
 	cp $(RARE_DISEASE_DIR)/current/*.hpoa $(HPOA_DIR)
 
-RELEASE_ASSETS_AFTER_RELEASE=$(foreach n,$(RELEASE_ASSETS), ../../$(n)) $(wildcard $(HPOA_DIR)/*)
+RELEASE_ASSETS_AFTER_RELEASE=$(foreach n,$(RELEASE_ASSETS), ../../$(n)) $(wildcard $(HPOA_DIR)/*) $(HPODIFF_RELEASE_ASSET)
 
 GHVERSION=v$(VERSION)
 
 .PHONY: public_release
 public_release:
 	@test $(GHVERSION)
+	@test -n "$(HPODIFF_OLD_VERSION)" || (echo "tmp/$(ONT).obo.old missing, run make hpo_diff first" && exit 1)
+	@test -f $(HPODIFF_RELEASE_ASSET) || (echo "$(HPODIFF_RELEASE_ASSET) missing, run make hpo_diff first" && exit 1)
 	ls -alt $(RELEASE_ASSETS_AFTER_RELEASE)
 	gh release create $(GHVERSION) --title "$(VERSION) Release" --draft $(RELEASE_ASSETS_AFTER_RELEASE) --generate-notes
 
