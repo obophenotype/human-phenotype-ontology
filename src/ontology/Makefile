@@ -12,7 +12,7 @@
 
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH               = bbd05a3a50f84b530ffd2d026d9cd2376277e5f2c271589f3c5fd614634e2ef1
+CONFIG_HASH               = c6a1a385838e2ef4c21e4d2dd7453499d61b8a6576149585a3bcd47e7f52ddca
 
 # ----------------------------------------
 # Common variables
@@ -245,11 +245,15 @@ all_reports: custom_reports robot_reports
 $(REPORTDIR)/%-obo-report.tsv: % | $(REPORTDIR)
 	$(ROBOT) report --input $< $(REPORT_LABEL) $(REPORT_PROFILE_OPTS) \
 	                --fail-on $(REPORT_FAIL_ON) \
+	                --base-iri http://purl.obolibrary.org/obo/HP_ \
+	                --base-iri http://purl.obolibrary.org/obo/hp \
 	                --print 5 --output $@
 
 $(REPORTDIR)/$(SRC)-obo-report.tsv: $(SRCMERGED) | $(REPORTDIR)
 	$(ROBOT) report --input $< $(REPORT_LABEL) $(REPORT_PROFILE_OPTS) \
 	                --fail-on $(REPORT_FAIL_ON) \
+	                --base-iri http://purl.obolibrary.org/obo/HP_ \
+	                --base-iri http://purl.obolibrary.org/obo/hp \
 	                --print 5 --output $@
 
 # ROBOT OWL profile check
