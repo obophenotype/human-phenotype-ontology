@@ -1,0 +1,17 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX oio: <http://www.geneontology.org/formats/oboInOwl#>
+
+# description: An obsolete HP class with a term replaced by value must be listed as an alternative id (oboInOwl:hasAlternativeId) on the replacement class.
+
+SELECT ?entity ?replacement ?error WHERE {
+  ?entity owl:deprecated true ;
+          <http://purl.obolibrary.org/obo/IAO_0100001> ?replaced_by .
+  FILTER(STRSTARTS(STR(?entity), "http://purl.obolibrary.org/obo/HP_"))
+  BIND(IF(isIRI(?replaced_by), ?replaced_by, IRI(REPLACE(STR(?replaced_by), "^HP:", "http://purl.obolibrary.org/obo/HP_"))) AS ?replacement)
+  BIND(REPLACE(STR(?entity), "^http://purl.obolibrary.org/obo/HP_", "HP:") AS ?entity_id)
+  FILTER NOT EXISTS {
+    ?replacement oio:hasAlternativeId ?alt_id .
+    FILTER(STR(?alt_id) = ?entity_id)
+  }
+  BIND("The obsolete entity has a term replaced by value, but the replacement does not list the entity as an alternative id." AS ?error)
+}
