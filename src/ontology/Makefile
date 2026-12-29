@@ -12,7 +12,7 @@
 
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH               = c6a1a385838e2ef4c21e4d2dd7453499d61b8a6576149585a3bcd47e7f52ddca
+CONFIG_HASH               = b847586b3096495b40a0f15c4f737b169e0e95e09ac2a911944731e956cfffcc
 
 # ----------------------------------------
 # Common variables
@@ -277,7 +277,7 @@ validate_profile_%: $(REPORTDIR)/validate_profile_owl2dl_%.txt
 # in files whose name is of the form NAME-violation.sparql. Adding the
 # NAME in the list below will enable the corresponding check.
 
-SPARQL_VALIDATION_CHECKS = equivalent-classes owldef-self-reference synonym_ends_with_illegal_character deprecated_class_reference iri-range label-with-iri taxon-range double-space illegal-synonym-type deprecated-consider illegal-annotation-property orcid-contributor orcid-xref-is-not-formatted-correctly xref-uses-unknown-prefix noparent nolabels missing-parent-hpo primary-label-translation-tag self-reference
+SPARQL_VALIDATION_CHECKS = equivalent-classes owldef-self-reference synonym_ends_with_illegal_character deprecated_class_reference iri-range label-with-iri taxon-range double-space illegal-synonym-type deprecated-consider illegal-annotation-property orcid-contributor orcid-xref-is-not-formatted-correctly xref-uses-unknown-prefix noparent nolabels missing-parent-hpo primary-label-translation-tag self-reference replaced-by-without-alt-id alt-id-replaced-by-mismatch
 
 sparql_test: $(SRCMERGED) | $(REPORTDIR)
 ifneq ($(SPARQL_VALIDATION_CHECKS),)
