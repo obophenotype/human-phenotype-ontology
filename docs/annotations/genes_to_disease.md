@@ -20,6 +20,6 @@ This file provides the disease to gene mappings that are used to create the phen
 
 The association types are:
 
-- MENDELIAN
-- POLYGENIC
-- UNKNOWN
+- MENDELIAN: OMIM diseases, unless they are POLYGENIC
+- POLYGENIC: OMIM diseases for which the comment in `mim2gene_medgen` contains "susceptibility"
+- UNKNOWN: all Orphanet diseases
