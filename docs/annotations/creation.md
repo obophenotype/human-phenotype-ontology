@@ -43,12 +43,12 @@ These lines have a "traceable author statement" (TAS). If the reference is indic
     | **qualifier** | — |
     | **hpo_id** | `HP:0000178` |
     | **reference** | `OMIM:183400` |
-    | **evidence** | `TASP` |
+    | **evidence** | `TAS` |
     | **onset** | — |
     | **frequency** | — |
     | **sex** | — |
     | **modifier** | — |
-    | **aspect** | — |
+    | **aspect** | `P` |
     | **biocuration** | `HPO:lccarmody[2018-10-03]` |
 
 

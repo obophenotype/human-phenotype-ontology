@@ -6,25 +6,25 @@ The HPO project provides a comprehensive set of computable definitions of rare d
 
 | Field | Item          | Required | Example                                 |
 | :---- | :-------------| :--------| :---------------------------------------|
-| 1 	| database_id	| Yes      | MIM:154700, ORPHA:558 or MONDO:0007947  |
+| 1 	| database_id	| Yes      | OMIM:154700, ORPHA:558 or DECIPHER:16   |
 |  2	| disease_name 	| Yes      | Achondrogenesis, type IB                |
 |  3	| qualifier	    | No       | NOT or empty                            |
 |  4	| hpo_id	    | Yes      | HP:0002487                              |
 |  5	| reference	    | Yes      | OMIM:154700 or PMID:15517394            |
 |  6	| evidence	    | Yes      | IEA, TAS, or PCS                              |
 |  7	| onset  	    | No       | HP:0003577                              |
-|  8	| frequency  	| No       | HP:0003577 or 12/45 or 22%              |
+|  8	| frequency  	| No       | HP:0040282 or 12/45 or 22%              |
 |  9	| sex  	        | No       | MALE or FEMALE                          |
 | 10 	| modifier 	    | No       | HP:0025257                              |
 |  11	| aspect        | Yes      | ‘P’, ‘C’, ‘I’, 'H', or ‘M’          |
 | 12    | biocuration   | Yes      | HPO:skoehler[YYYY-MM-DD]                |
 
 
-The file contains 12 tab-separated fields, some of which can be left empty. The ‘Modifier’ and ‘BiocurationBy’ fields can contain multiple items separated by semicolons. For instance, to indicate that a disease is characterized by a skin rash (HP:0000988) that is Recurrent (HP:0031796) and Triggered by cold (HP:0025206) one would annotate HP:0031796;HP:0025206 in the Modifier column. Many annotations go through multiple stages of biocuration. In this case, the individual biocuration events are also added as a semicolon-separated list.
+The file contains 12 tab-separated fields, some of which can be left empty. The ‘Reference’, ‘Modifier’ and ‘BiocurationBy’ fields can contain multiple items separated by semicolons. For instance, to indicate that a disease is characterized by a skin rash (HP:0000988) that is Recurrent (HP:0031796) and Triggered by cold (HP:0025206) one would annotate HP:0031796;HP:0025206 in the Modifier column. Many annotations go through multiple stages of biocuration. In this case, the individual biocuration events are also added as a semicolon-separated list.
 
 
 ## 1. database_id
-The disease identifier, such as MIM:154700, ORPHA:558 or MONDO:0007947  
+The disease identifier, such as OMIM:154700, ORPHA:558 or DECIPHER:16  
 
 ## 2. disease_name
 The corresponding name (label) of the disease in the corresponding database
@@ -36,7 +36,7 @@ The corresponding name (label) of the disease in the corresponding database
 The HPO identifier (Note that the corresponding label needs to be looked up)
 
 ## 5. reference
-A citation (usually PMID or OMIM) to support the annotation
+One or more citations (usually PMID or OMIM) to support the annotation (semicolon-separated), e.g., PMID:32514796;PMID:32870709
 
 ## 6. evidence
 This required field indicates the level of evidence supporting the annotation. Annotations that have been extracted by parsing the Clinical Features sections of the omim.txt file are assigned the evidence code IEA (inferred from electronic annotation). Please note that you need to contact OMIM in order to reuse these annotations in other software products. Other codes include PCS for published clinical study. This should be used for information extracted from articles in the medical literature. Generally, annotations of this type will include the PubMed id of the published study in the DB_Reference field. Finally we have TAS, which stands for “traceable author statement”, usually reviews or disease entries (e.g. OMIM) that only refers to the original publication.
