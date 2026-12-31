@@ -891,10 +891,10 @@ $(TRANSLATIONSDIR)/hp-nl-preprocessed.babelon.tsv: $(TRANSLATIONS_ONTOLOGY) $(TR
 	        -o $@
 
 $(TRANSLATIONSDIR)/hp-fr.babelon.tsv:
-	wget "https://docs.google.com/spreadsheets/d/e/2PACX-1vTSW8DZMQ0tuLj-oDf4wn2OQz5CcPjCSYp7yfgUCwdzBzy90z4oIAyyDixDVAn_WUdt8qOOjCIxAu4-/pub?gid=534060692&single=true&output=tsv" -O $@
+	wget "https://raw.githubusercontent.com/obophenotype/hpo-translations/main/babelon/hp-fr.babelon.tsv" -O $@
 
 $(TRANSLATIONSDIR)/hp-fr.synonyms.tsv:
-	wget "https://docs.google.com/spreadsheets/d/e/2PACX-1vTSW8DZMQ0tuLj-oDf4wn2OQz5CcPjCSYp7yfgUCwdzBzy90z4oIAyyDixDVAn_WUdt8qOOjCIxAu4-/pub?gid=1827507876&single=true&output=tsv" -O $@
+	wget "https://raw.githubusercontent.com/obophenotype/hpo-translations/main/babelon/hp-fr.synonyms.tsv" -O $@
 
 $(TRANSLATIONSDIR)/hp-fr-preprocessed.babelon.tsv: $(TRANSLATIONS_ONTOLOGY) $(TRANSLATIONSDIR)/hp-fr.babelon.tsv
 	$(BABELONPY) prepare-translation $(TRANSLATIONSDIR)/hp-fr.babelon.tsv \
